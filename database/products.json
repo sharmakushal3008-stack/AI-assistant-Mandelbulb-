@@ -1,0 +1,134 @@
+[
+  {
+    "id": "PRD-1001",
+    "name": "Nike Pegasus Trail Runner",
+    "category": "Running Shoes",
+    "brand": "Nike",
+    "price": 5999,
+    "rating": 4.4,
+    "stock": 18,
+    "description": "Cushioned running shoes for road and light trail workouts.",
+    "image_url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PRD-1002",
+    "name": "Adidas Run Lite",
+    "category": "Running Shoes",
+    "brand": "Adidas",
+    "price": 3999,
+    "rating": 4.2,
+    "stock": 24,
+    "description": "Lightweight daily trainers with breathable mesh support.",
+    "image_url": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PRD-1003",
+    "name": "Puma Velocity Nitro",
+    "category": "Running Shoes",
+    "brand": "Puma",
+    "price": 3499,
+    "rating": 4.6,
+    "stock": 12,
+    "description": "Responsive running shoes with a flexible grip outsole.",
+    "image_url": "https://images.unsplash.com/photo-1543508282-6319a3e2621f?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PRD-2001",
+    "name": "Urban Commuter Backpack",
+    "category": "Backpacks",
+    "brand": "Wildcraft",
+    "price": 2499,
+    "rating": 4.3,
+    "stock": 30,
+    "description": "Water-resistant 24L backpack with padded laptop storage.",
+    "image_url": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PRD-2002",
+    "name": "Minimal Laptop Backpack",
+    "category": "Backpacks",
+    "brand": "Safari",
+    "price": 1799,
+    "rating": 4.1,
+    "stock": 0,
+    "description": "Slim everyday backpack with organizer pockets.",
+    "image_url": "https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PRD-2003",
+    "name": "Bellroy Classic Backpack",
+    "category": "Backpacks",
+    "brand": "Bellroy",
+    "price": 8999,
+    "rating": 4.7,
+    "stock": 5,
+    "description": "Premium water-resistant modern laptop bag.",
+    "image_url": "https://images.unsplash.com/photo-1491637639811-60a21564c253?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PRD-3001",
+    "name": "NoiseFit Active Smartwatch",
+    "category": "Smartwatches",
+    "brand": "Noise",
+    "price": 4499,
+    "rating": 4.0,
+    "stock": 16,
+    "description": "Fitness watch with heart-rate tracking and long battery life.",
+    "image_url": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PRD-3002",
+    "name": "boAt Wave Prime Smartwatch",
+    "category": "Smartwatches",
+    "brand": "boAt",
+    "price": 2499,
+    "rating": 4.2,
+    "stock": 40,
+    "description": "Affordable wellness tracker with HD screen display.",
+    "image_url": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PRD-3003",
+    "name": "Apple Watch SE",
+    "category": "Smartwatches",
+    "brand": "Apple",
+    "price": 29900,
+    "rating": 4.8,
+    "stock": 8,
+    "description": "Premium smartwatch with advanced health monitoring.",
+    "image_url": "https://images.unsplash.com/photo-1434494878577-86c23bcb06b9?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PRD-4001",
+    "name": "Sony WH-1000XM4 Wireless",
+    "category": "Headphones",
+    "brand": "Sony",
+    "price": 19999,
+    "rating": 4.8,
+    "stock": 10,
+    "description": "Premium active noise canceling over-ear headphones.",
+    "image_url": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PRD-4002",
+    "name": "JBL Tune 760NC Noise Canceling",
+    "category": "Headphones",
+    "brand": "JBL",
+    "price": 5999,
+    "rating": 4.3,
+    "stock": 15,
+    "description": "Comfortable active noise canceling wireless headphones.",
+    "image_url": "https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PRD-4003",
+    "name": "boAt Rockerz 550 Over-Ear",
+    "category": "Headphones",
+    "brand": "boAt",
+    "price": 1999,
+    "rating": 4.1,
+    "stock": 25,
+    "description": "Budget-friendly over-ear wireless headphones with deep bass.",
+    "image_url": "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?auto=format&fit=crop&w=600&q=80"
+  }
+]

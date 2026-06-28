@@ -1,0 +1,57 @@
+[
+  {
+    "order_id": "ORD-1001",
+    "product_id": "PRD-2001",
+    "quantity": 1,
+    "status": "Delivered",
+    "tracking_number": "TRK-91820",
+    "expected_delivery": "25 June 2026",
+    "customer_name": "Aarav",
+    "shipping_address": "221B Park Street, Bengaluru, Karnataka",
+    "courier": "BlueDart"
+  },
+  {
+    "order_id": "ORD-1002",
+    "product_id": "PRD-1001",
+    "quantity": 1,
+    "status": "Shipped",
+    "tracking_number": "TRK-28473",
+    "expected_delivery": "29 June 2026",
+    "customer_name": "Maya",
+    "shipping_address": "18 MG Road, Pune, Maharashtra",
+    "courier": "Delhivery"
+  },
+  {
+    "order_id": "ORD-1003",
+    "product_id": "PRD-3001",
+    "quantity": 2,
+    "status": "Processing",
+    "tracking_number": "TRK-55219",
+    "expected_delivery": "2 July 2026",
+    "customer_name": "Rohan",
+    "shipping_address": "44 Lake View Road, Hyderabad, Telangana",
+    "courier": "Ecom Express"
+  },
+  {
+    "order_id": "ORD-1004",
+    "product_id": "PRD-4001",
+    "quantity": 1,
+    "status": "Processing",
+    "tracking_number": "TRK-98124",
+    "expected_delivery": "5 July 2026",
+    "customer_name": "Priya",
+    "shipping_address": "77 Residency Road, Chennai, Tamil Nadu",
+    "courier": "BlueDart"
+  },
+  {
+    "order_id": "ORD-1005",
+    "product_id": "PRD-2003",
+    "quantity": 1,
+    "status": "Shipped",
+    "tracking_number": "TRK-44109",
+    "expected_delivery": "1 July 2026",
+    "customer_name": "Kabir",
+    "shipping_address": "102 Park Avenue, Delhi",
+    "courier": "Delhivery"
+  }
+]
